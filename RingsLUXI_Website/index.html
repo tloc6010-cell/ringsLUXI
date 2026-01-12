@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Rings LUXI</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+<div class="logo">
+<img src="images/logo.png">
+<span>Rings LUXI</span>
+</div>
+<nav>
+<a class="active" href="index.html">Trang chủ</a>
+<a href="gioithieu.html">Giới thiệu</a>
+<a href="sanpham.html">Sản phẩm</a>
+<a href="lienhe.html">Liên hệ</a>
+</nav>
+</header>
+
+<div class="banner">
+<h1>Khởi đầu cho mãi mãi</h1>
+</div>
+
+<section>
+<h2>Sản phẩm nổi bật</h2>
+
+<div class="featured-products">
+
+    <div class="product">
+        <img src="images/ring1.jpg" style="width:150px;height:120px;object-fit:contain;">
+        <h3>Nhẫn Classic</h3>
+        <p class="price">12.500.000 VNĐ</p>
+        <button onclick="openOrder()">Đặt mua</button>
+    </div>
+
+    <div class="product">
+        <img src="images/ring2.jpg" style="width:150px;height:120px;object-fit:contain;">
+        <h3>Nhẫn Diamond</h3>
+        <p class="price">18.900.000 VNĐ</p>
+        <button onclick="openOrder()">Đặt mua</button>
+    </div>
+
+</div>
+
+<div class="view-more">
+    <a href="sanpham.html"><button>Xem thêm sản phẩm</button></a>
+</div>
+</section>
+
+<footer>© 2026 Rings LUXI</footer>
+
+<!-- MODAL -->
+<div class="modal" id="orderModal">
+<div class="modal-content">
+<h3>Thông tin đặt hàng</h3>
+<input type="text" placeholder="Họ tên">
+<input type="tel" placeholder="Số điện thoại">
+<input type="email" placeholder="Email">
+<input type="text" placeholder="Địa chỉ nhận hàng">
+<button onclick="confirmOrder()">Xác nhận đặt hàng</button>
+<div class="success-message" id="orderSuccess">
+🎉 Đặt hàng thành công!
+</div>
+<button onclick="closeOrder()" style="margin-top:10px">Đóng</button>
+</div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

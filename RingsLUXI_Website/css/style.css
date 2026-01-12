@@ -1,0 +1,226 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+}
+
+body{
+    background:#fff8e1;
+    color:#333;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,#d4af37,#b8962e);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{width:100px}
+.logo span{font-size:22px;font-weight:bold}
+
+nav a{
+    margin-left:20px;
+    text-decoration:none;
+    color:#000;
+    font-weight:bold;
+    position:relative;
+}
+
+nav a::after{
+    content:"";
+    position:absolute;
+    width:0;
+    height:2px;
+    background:#000;
+    bottom:-5px;
+    left:0;
+    transition:.3s;
+}
+
+nav a:hover::after,
+nav a.active::after{width:100%}
+
+/* BANNER */
+.banner{
+    padding:90px 20px;
+    text-align:center;
+    background:linear-gradient(rgba(212,175,55,.5),rgba(212,175,55,.5)),
+    url("../images/ring1.jpg") center/cover no-repeat;
+}
+
+.banner h1{font-size:42px}
+
+/* SECTION */
+section{padding:60px 40px}
+h2{text-align:center;margin-bottom:30px}
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+}
+
+.product{
+    background:#fff;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.product:hover{transform:translateY(-8px)}
+.product img{width:100%}
+
+.price{
+    color:#d4af37;
+    font-weight:bold;
+    margin:8px 0;
+}
+
+button{
+    padding:10px 15px;
+    background:linear-gradient(135deg,#d4af37,#b8962e);
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* VIEW MORE */
+.view-more{
+    text-align:center;
+    margin-top:30px;
+}
+
+/* MODAL ĐẶT HÀNG */
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.6);
+    justify-content:center;
+    align-items:center;
+}
+
+.modal-content{
+    background:#fff;
+    padding:25px;
+    width:350px;
+}
+
+.modal-content h3{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.modal-content input{
+    width:100%;
+    padding:10px;
+    margin-bottom:10px;
+}
+
+.success-message{
+    display:none;
+    margin-top:10px;
+    padding:10px;
+    background:#d4af37;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* CONTACT */
+.contact-form{
+    max-width:500px;
+    margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:12px;
+}
+
+/* FOOTER */
+footer{
+    background:#b8962e;
+    text-align:center;
+    padding:15px;
+}
+/* ===== BANNER GIỚI THIỆU ===== */
+.about-banner {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+}
+
+.about-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+.about-banner-text {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #f5d76e;
+    text-align: center;
+}
+
+.about-banner-text h1 {
+    font-size: 48px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.about-banner-text p {
+    font-size: 20px;
+    font-style: italic;
+    color: #fff;
+}
+/* ===== SẢN PHẨM NỔI BẬT TRANG CHỦ ===== */
+.featured-products {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.featured-products .product {
+    width: 320px;
+    background: #fff;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+}
+
+.featured-products .product img {
+    width: 160px;
+    height: 140px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+

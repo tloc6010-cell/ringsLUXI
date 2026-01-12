@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Sản phẩm | Rings LUXI</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">
+        <img src="images/logo.png" alt="Rings LUXI">
+        <span>Rings LUXI</span>
+    </div>
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="gioithieu.html">Giới thiệu</a>
+        <a class="active" href="sanpham.html">Sản phẩm</a>
+        <a href="lienhe.html">Liên hệ</a>
+    </nav>
+</header>
+
+<!-- BANNER -->
+<div class="banner">
+    <h1>Bộ sưu tập nhẫn cưới</h1>
+</div>
+
+<!-- PRODUCT LIST -->
+<section>
+<h2>Tất cả sản phẩm</h2>
+
+<div class="products">
+
+    <div class="product">
+        <img src="images/ring1.jpg">
+        <h3>Nhẫn Classic</h3>
+        <p class="price">12.500.000 VNĐ</p>
+        <button onclick="openOrder()">Đặt mua</button>
+    </div>
+
+    <div class="product">
+        <img src="images/ring2.jpg">
+        <h3>Nhẫn Diamond</h3>
+        <p class="price">18.900.000 VNĐ</p>
+        <button onclick="openOrder()">Đặt mua</button>
+    </div>
+
+    <div class="product">
+        <img src="images/rings3.jpg">
+        <h3>Nhẫn Eternity</h3>
+        <p class="price">22.300.000 VNĐ</p>
+        <button onclick="openOrder()">Đặt mua</button>
+    </div>
+
+    <div class="product">
+        <img src="images/ring4.jpg">
+        <h3>Nhẫn Royal</h3>
+        <p class="price">26.800.000 VNĐ</p>
+        <button onclick="openOrder()">Đặt mua</button>
+    </div>
+
+    <div class="product">
+        <img src="images/ring5.jpg">
+        <h3>Nhẫn Promise</h3>
+        <p class="price">14.200.000 VNĐ</p>
+        <button onclick="openOrder()">Đặt mua</button>
+    </div>
+
+    <div class="product">
+        <img src="images/ring6.jpg">
+        <h3>Nhẫn Infinity</h3>
+        <p class="price">19.600.000 VNĐ</p>
+        <button onclick="openOrder()">Đặt mua</button>
+    </div>
+
+    <div class="product">
+        <img src="images/ring7.jpg">
+        <h3>Nhẫn Harmony</h3>
+        <p class="price">21.900.000 VNĐ</p>
+        <button onclick="openOrder()">Đặt mua</button>
+    </div>
+
+    <div class="product">
+        <img src="images/ring8.jpg">
+        <h3>Nhẫn Luxury Gold</h3>
+        <p class="price">29.500.000 VNĐ</p>
+        <button onclick="openOrder()">Đặt mua</button>
+    </div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Rings LUXI – Khởi đầu cho mãi mãi
+</footer>
+
+<!-- MODAL ĐẶT HÀNG -->
+<div class="modal" id="orderModal">
+    <div class="modal-content">
+        <h3>Thông tin đặt hàng</h3>
+
+        <input type="text" placeholder="Họ và tên">
+        <input type="tel" placeholder="Số điện thoại">
+        <input type="email" placeholder="Email">
+        <input type="text" placeholder="Địa chỉ nhận hàng">
+
+        <button onclick="confirmOrder()">Xác nhận đặt hàng</button>
+
+        <div class="success-message" id="orderSuccess">
+            🎉 Đặt hàng thành công! Chúng tôi sẽ liên hệ sớm nhất.
+        </div>
+
+        <button onclick="closeOrder()" style="margin-top:10px">Đóng</button>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
